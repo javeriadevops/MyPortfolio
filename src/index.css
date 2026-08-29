@@ -1,0 +1,21 @@
+/* Global reset — the portfolio component brings its own styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fdf2f3;
+}
+
+/* Visible focus ring for keyboard users */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #d4697f;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
